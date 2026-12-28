@@ -1,0 +1,15 @@
+
+# macOS files
+.DS_Store
+.AppleDouble
+
+# Debugging folders
+*.dSYM/
+
+# VS Code settings
+.vscode/
+
+# Compiled files
+*.o
+*.out
+a.out
