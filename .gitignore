@@ -3,8 +3,7 @@
 .DS_Store
 .AppleDouble
 
-# Debugging folders
-*.dSYM/
+
 
 # VS Code settings
 .vscode/
@@ -14,10 +13,7 @@
 *.out
 a.out
 
-# Compiled executables
-a.out
-*.o
-*.dSYM/
+
 
 # Build directories
 build/
@@ -28,4 +24,10 @@ out/
 *
 !*.*
 !*/
+# Compiled executables
+a.out
+*.o
+*.dSYM/
 
+# Debugging folders
+*.dSYM/
