@@ -13,3 +13,9 @@
 *.o
 *.out
 a.out
+
+# Compiled executables
+a.out
+*.o
+*.dSYM/
+
