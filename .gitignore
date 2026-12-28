@@ -19,3 +19,13 @@ a.out
 *.o
 *.dSYM/
 
+# Build directories
+build/
+bin/
+out/
+
+# Ignore all files without an extension (macOS executables)
+*
+!*.*
+!*/
+
