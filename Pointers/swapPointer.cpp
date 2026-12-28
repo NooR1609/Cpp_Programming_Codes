@@ -1,3 +1,5 @@
+//Swap two numbers through pointers by using a temporary variable.
+
 #include<iostream>
 using namespace std;
 
@@ -17,7 +19,7 @@ int main(){
     cout<<"Enter y:";
     cin>>y;
 
-    cout<<"Orizinal x,y: "<<x <<" "<<y <<endl;
+    cout<<"Original x,y: "<<x <<" "<<y <<endl;
 
     swap(x,y);
     cout<<"Swapped x,y: "<<x <<" "<<y <<endl;

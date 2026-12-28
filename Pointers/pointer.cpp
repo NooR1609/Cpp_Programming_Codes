@@ -1,3 +1,7 @@
+/*Declare a pointer to an integer, 
+store the address of an integer variable, print the address.
+print the dereferenced value .*/
+
 #include<iostream>
 using namespace std;
 
