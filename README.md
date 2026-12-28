@@ -26,7 +26,7 @@ This repository contains my chapter-wise C++ programming practice, including pro
 - [Problem 03: Print Odd Natural Numbers](Loop/odd1to100.cpp)
 - [Problem 04: Print A.P.(Arithmetic Progression)](Loop/ap.cpp)
 - [Problem 05: Print G.P.(Geometric Progression)](Loop/gp.cpp)
-- [Problem 06: Find Highest Factor](Loop/highest fac.cpp)
+- [Problem 06: Find Highest Factor](Loop/highest_fac.cpp)
 - [Problem 07: Check whether Composite or Prime](Loop/composite.cpp)
 - [Problem 08: Factorial of a Number](Loop/factorial.cpp)
 
