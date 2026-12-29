@@ -87,7 +87,7 @@ This repository contains my chapter-wise C++ programming practice, including pro
   
 - [Problem 02: Print Number 1 to n without ext parameter.](Recursion/print1toNwithoutExtraParam.cpp)
 - [Problem 03: Print Number n to 1.](Recursion/printNto1.cpp)
-- [Problem 04: Print Sum 1 to n.](Functions/nCr_nPr.cpp)
+- [Problem 04: Print Sum 1 to n.](Recursion/sum1toN.cpp)
 - [Problem 05: Calculate Power.](Recursion/power.cpp) 
 - [Problem 06: Calculate Factorial.](Recursion/Factorial.cpp)
 - [Problem 07: Find nth Fibonacci Number.](Recursion/fibonacciNum.cpp)
