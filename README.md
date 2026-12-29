@@ -1,9 +1,21 @@
 # C++ Programming Codes.
 
 ## Introduction to C++
-
 This repository contains my chapter-wise C++ programming practice, including problems, solutions, and important programming concepts.
 
+## 🎯 Objectives
+
+- Strengthen C++ programming fundamentals.
+- Improve logical thinking and problem-solving abilities.
+- Practice different programming concepts through coding problems.
+- Build a strong foundation for Data Structures and Algorithms.
+
+## 🛠️ Tech Stack
+
+- **Language:** C++
+- **IDE:** Visual Studio Code
+- **Version Control:** Git & GitHub
+  
 ### Chapter 1: Conditional Statements.
 
 - [Problem 01: Check Even or Odd.](Conditional-Statements/evenOdd.cpp)
@@ -42,7 +54,6 @@ This repository contains my chapter-wise C++ programming practice, including pro
 - [Problem 05: Print Alphabete Square 1.](Pattern-Printing/alpha.cpp)
 - [Problem 06: Print Alphabete Square 2.](Pattern-Printing/alpha2.cpp)
 - [Problem 07: Print Alphabete Square 3.](Pattern-Printing/alpha3.cpp)
-- 
 - [Problem 08: Print Star Triangle.](Pattern-Printing/starTriangle.cpp)
 - [Problem 09: Print Inverted Star Triangle.](Pattern-Printing/invStarTriangle.cpp)
 - [Problem 10: Print Number Triangle 1.](Pattern-Printing/numTriangle.cpp)
@@ -118,5 +129,13 @@ This repository contains my chapter-wise C++ programming practice, including pro
 - [Problem 11: Store 10 at each index of a matrix.](2D-Arrays/store10matrix.cpp)
 
 
+
+## 👨‍💻 About Me
+Hi, I'm **Noor Ahmad Khan** - B.Tech-CSE student, passionate about programming, problem-solving, and Software Development.
+
+Currently strengthening my programming fundamentals and preparing to explore Data Structures and Algorithms.
+
+---
+⭐ Thank You for Visiting My Repository!
 
 
