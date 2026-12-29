@@ -3,14 +3,14 @@
 ## Introduction to C++
 This repository contains my chapter-wise C++ programming practice, including problems, solutions, and important programming concepts.
 
-## 🎯 Objectives
+### 🎯 Objectives
 
 - Strengthen C++ programming fundamentals.
 - Improve logical thinking and problem-solving abilities.
 - Practice different programming concepts through coding problems.
 - Build a strong foundation for Data Structures and Algorithms.
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 - **Language:** C++
 - **IDE:** Visual Studio Code
