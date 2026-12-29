@@ -7,6 +7,7 @@ This repository contains my chapter-wise C++ programming practice, including pro
 ### Chapter 1: Conditional Statements.
 
 - [Problem 01: Check Even or Odd.](Conditional-Statements/evenOdd.cpp)
+  
 - [Problem 02: Triangle Validity by Angles.](Conditional-Statements/angle_triangle.cpp)
 - [Problem 03: Print Absolute Value.](Conditional-Statements/absolute.cpp)
 - [Problem 04: Check Rectangle area or Perimeter is greater.](Conditional-Statements/area_perim.cpp)
@@ -22,6 +23,7 @@ This repository contains my chapter-wise C++ programming practice, including pro
 ### Chapter 2: Loops.
 
 - [Problem 01: Print Natural Numbers.](Loop/num1-100.cpp)
+  
 - [Problem 02: Print Even Natural Numbers.](Loop/even1to100.cpp)
 - [Problem 03: Print Odd Natural Numbers.](Loop/odd1to100.cpp)
 - [Problem 04: Print A.P.(Arithmetic Progression).](Loop/ap.cpp)
@@ -33,13 +35,14 @@ This repository contains my chapter-wise C++ programming practice, including pro
 ### Chapter 3: Pattern Printing.
 
 - [Problem 01: Print Solid Rectangle.](Pattern-Printing/Rectangle.cpp)
+  
 - [Problem 02: Print Solid Square.](Pattern-Printing/solidSquare.cpp)
 - [Problem 03: Print Number Square 1.](Pattern-Printing/number.cpp)
 - [Problem 04: Print Number Square 2.](Pattern-Printing/num.cpp)
 - [Problem 05: Print Alphabete Square 1.](Pattern-Printing/alpha.cpp)
 - [Problem 06: Print Alphabete Square 2.](Pattern-Printing/alpha2.cpp)
 - [Problem 07: Print Alphabete Square 3.](Pattern-Printing/alpha3.cpp)
-  
+- 
 - [Problem 08: Print Star Triangle.](Pattern-Printing/starTriangle.cpp)
 - [Problem 09: Print Inverted Star Triangle.](Pattern-Printing/invStarTriangle.cpp)
 - [Problem 10: Print Number Triangle 1.](Pattern-Printing/numTriangle.cpp)
@@ -54,6 +57,7 @@ This repository contains my chapter-wise C++ programming practice, including pro
 ### Chapter 4: Functions.
 
 - [Problem 01: Sum of Two Numbers.](Functions/intSum.cpp)
+
 - [Problem 02: Swap Two Numbers.](Functions/swapfunction.cpp)
 - [Problem 03: Swap Numbers without using extra variable.](Functions/swapWOexVariable.cpp)
 - [Problem 04: find min,max & power using library function.](Functions/libraryfunction.cpp)
@@ -62,7 +66,10 @@ This repository contains my chapter-wise C++ programming practice, including pro
 ### Chapter 5: Pointers.
 
 - [Problem 01: Print : Address & Derefrenced value.](Pointers/pointer.cpp)
+  
 - [Problem 02: Print and Update Value.](Pointers/pointerValue.cpp)
 - [Problem 03: Swap Two Numbers.](Pointers/swapPointer.cpp)
+
+### Chapter 6: Recursion.
 
 
