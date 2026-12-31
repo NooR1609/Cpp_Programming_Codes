@@ -1,6 +1,7 @@
 //Calculate nPr using functions for factorial.
 
-//Permutation = n!/(r!*(n-r)!)
+//Combination = n!/(r!*(n-r)!)
+//permutation = n!/(n-r)!
 
 
 
@@ -28,6 +29,7 @@ int main(){
     }
 
     cout<<"nCr: "<<a/(b*c) <<endl;
+    cout<<"nPr: "<<a/c <<endl;
 
 
 

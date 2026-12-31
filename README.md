@@ -23,9 +23,9 @@ This repository contains my chapter-wise C++ programming practice, including pro
 - [Problem 02: Triangle Validity by Angles.](Conditional-Statements/angle_triangle.cpp)
 - [Problem 03: Print Absolute Value.](Conditional-Statements/absolute.cpp)
 - [Problem 04: Check Rectangle area or Perimeter is greater.](Conditional-Statements/area_perim.cpp)
-- [Problem 05: Check Divisibilty by 5.](Conditional-Statements/divisible.cpp)
-- [Problem 06: Check Divisibilty by 5 AND 3.](Conditional-Statements/divby5&3.cpp)
-- [Problem 07: Check Divisibilty by 5 OR 3.](Conditional-Statements/divby5or3.cpp)
+- [Problem 05: Check Divisibility by 5.](Conditional-Statements/divisible.cpp)
+- [Problem 06: Check Divisibility by 5 AND 3.](Conditional-Statements/divby5&3.cpp)
+- [Problem 07: Check Divisibility by 5 OR 3.](Conditional-Statements/divby5or3.cpp)
 - [Problem 08: Check Leap Year.](Conditional-Statements/leap_year.cpp)
 - [Problem 09: Check Quadrant.](Conditional-Statements/profit_loss.cpp)
 - [Problem 10: Check Profit or Loss.](Conditional-Statements/quadrant.cpp)
@@ -43,6 +43,13 @@ This repository contains my chapter-wise C++ programming practice, including pro
 - [Problem 06: Find Highest Factor.](Loop/highest_fac.cpp)
 - [Problem 07: Check whether Composite or Prime.](Loop/composite.cpp)
 - [Problem 08: Factorial of a Number.](Loop/factorial.cpp)
+- [Problem 09: Permutation and combination.](Loop/nCr_nPr.cpp)
+- [Problem 10: Count Digits of a Number.](Loop/count_digit.cpp)
+- [Problem 11: Print Odd Number using continue.](Loop/oddnum_continue.cpp)
+- [Problem 12: calculate sum of digits.](Loop/sum_digits.cpp)
+- [Problem 13: Print Reverse order digits of a number.](Loop/sum_digits.cpp)
+
+
 
 ### Chapter 3: Pattern Printing.
 
@@ -51,16 +58,16 @@ This repository contains my chapter-wise C++ programming practice, including pro
 - [Problem 02: Print Solid Square.](Pattern-Printing/solidSquare.cpp)
 - [Problem 03: Print Number Square 1.](Pattern-Printing/number.cpp)
 - [Problem 04: Print Number Square 2.](Pattern-Printing/num.cpp)
-- [Problem 05: Print Alphabete Square 1.](Pattern-Printing/alpha.cpp)
-- [Problem 06: Print Alphabete Square 2.](Pattern-Printing/alpha2.cpp)
-- [Problem 07: Print Alphabete Square 3.](Pattern-Printing/alpha3.cpp)
+- [Problem 05: Print Alphabet Square 1.](Pattern-Printing/alpha.cpp)
+- [Problem 06: Print Alphabet Square 2.](Pattern-Printing/alpha2.cpp)
+- [Problem 07: Print Alphabet Square 3.](Pattern-Printing/alpha3.cpp)
 - [Problem 08: Print Star Triangle.](Pattern-Printing/starTriangle.cpp)
 - [Problem 09: Print Inverted Star Triangle.](Pattern-Printing/invStarTriangle.cpp)
 - [Problem 10: Print Number Triangle 1.](Pattern-Printing/numTriangle.cpp)
 - [Problem 11: Print Number Triangle 2.](Pattern-Printing/numTriangle2.cpp)
 - [Problem 12: Print Inverted Number Triangle.](Pattern-Printing/invNumTriangle.cpp)
 - [Problem 13: Print Odd Number Triangle.](Pattern-Printing/oddNumTriangle.cpp)
-- [Problem 14: Print Alphabete Triangle .](Pattern-Printing/alphaTriangle.cpp)
+- [Problem 14: Print Alphabet Triangle .](Pattern-Printing/alphaTriangle.cpp)
 - [Problem 15: Print Inverted Alpha Triangle.](Pattern-Printing/invAlphatriangle.cpp)
 - [Problem 16: Print AlphaNumeric Triangle.](Pattern-Printing/alphaNumericTriangle.cpp)
 - [Problem 17: Print Floyd's Triangle.](Pattern-Printing/FloydsTriangle.cpp)
@@ -76,7 +83,7 @@ This repository contains my chapter-wise C++ programming practice, including pro
 
 ### Chapter 5: Pointers.
 
-- [Problem 01: Print : Address & Derefrenced value.](Pointers/pointer.cpp)
+- [Problem 01: Print : Address & Dereferenced value.](Pointers/pointer.cpp)
   
 - [Problem 02: Print and Update Value.](Pointers/pointerValue.cpp)
 - [Problem 03: Swap Two Numbers.](Pointers/swapPointer.cpp)
@@ -109,7 +116,7 @@ This repository contains my chapter-wise C++ programming practice, including pro
 - [Problem 11: Check Palindrome Array.](Arrays/palindromeArray.cpp)
 - [Problem 12: Find Minimum Value.](Arrays/minArray.cpp)
 - [Problem 13: Find Maximum Value.](Arrays/maxArray.cpp)
-- [Problem 14: Calculate Diffrence b/w even & odd index Sum.](Arrays/diffOddEven.cpp)
+- [Problem 14: Calculate Difference b/w even & odd index Sum.](Arrays/diffOddEven.cpp)
 - [Problem 15: Change Value of Array Elements ATQ.](Arrays/changeValue.cpp)
 - [Problem 16: Find Largest & 2nd Largest Element.](Arrays/2ndLargest.cpp)
 
