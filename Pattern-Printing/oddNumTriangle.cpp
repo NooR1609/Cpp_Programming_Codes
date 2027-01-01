@@ -1,10 +1,9 @@
 /*
-Print a number triangle: row 1 contains 1, row 2 contains 1 2, and so on.
+Print a odd number triangle: row 1 contains 1, row 2 contains 1 3, and so on.
 1
-1 2
-1 2 3
-1 2 3 4
-
+1 3
+1 3 5
+1 3 5 7
 */
 
 

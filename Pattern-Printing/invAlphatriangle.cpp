@@ -1,9 +1,10 @@
 /*
-Print a number triangle: row 1 contains 1, row 2 contains 1 2, and so on.
-A
-A B
-A B C
+Print a inverted alphabet triangle: row 1 contains A B C D, row 2 contains A B C, and so on.
 A B C D
+A B C 
+A B 
+A 
+
 
 */
 

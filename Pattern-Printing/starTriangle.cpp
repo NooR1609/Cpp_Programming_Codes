@@ -1,5 +1,5 @@
 /*
-Print the inverted star triangle.
+Print the star triangle.
 *
 * *
 * * *

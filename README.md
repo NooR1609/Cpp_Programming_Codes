@@ -99,6 +99,8 @@ This repository contains my chapter-wise C++ programming practice, including pro
 - [Problem 06: Calculate Factorial.](Recursion/Factorial.cpp)
 - [Problem 07: Find nth Fibonacci Number.](Recursion/fibonacciNum.cpp)
 - [Problem 08: Print Fibonacci Series.](Recursion/fibonacciSeries.cpp)
+- [Problem 09: Count the digit of a number.](Recursion/count_digit.cpp)
+- [Problem 10: Calculate sum of Digits of a number.](Recursion/sum_digit.cpp)
 
 ### Chapter 7: Arrays.
 
